@@ -1,5 +1,5 @@
 
-# First Docker Project(ongoin)
+# First Docker Project(on going)
 
 This project demonstrates a simple Python application running inside Docker.
 
